@@ -8,6 +8,7 @@ Below is the output :
 
 
 Label is used to display current time on the form.
+
 We are calling gettime() function infinitely after every second.
  
 
